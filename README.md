@@ -65,7 +65,7 @@ git clone https://github.com/shinnanchanguk/edu-game-design ~/.claude/skills/edu
 
 ## 브로콜리 점검
 
-반드시 없애는 세 가지입니다.
+AI 는 만든 게임에 아래 세 가지가 남지 않게 합니다.
 
 1. 게임을 멈추고 문제 창이 뜬다.
 2. "정답입니다", "오답입니다" 같은 판정 문구가 나온다.
